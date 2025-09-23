@@ -4,14 +4,14 @@ This project applies customer segmentation techniques on a retail dataset to unc
 
 
 #### Project Workflow
-🧹 Data Exploration & Cleaning
+#### 🧹 Data Exploration & Cleaning
 
 - Count unique values per column and list the top 10 most frequent values in categorical fields
 - Check for zero or negative values in numeric columns
 - Create new categorical features from numeric data (using conditional statements)
 - Rename selected columns for clarity
 
-🏗️ Feature Engineering
+#### 🏗️ Feature Engineering
 - Scale numeric columns (to ensure equal contribution in models)
 - Compute average income in relation to gender
 - Calculate max, min, and mean for numeric columns per group
@@ -19,7 +19,7 @@ This project applies customer segmentation techniques on a retail dataset to unc
 - Add flags and calculate averages for specific conditions
 - Compute correlations between numeric features
 
-📊 Exploratory Data Analysis (EDA)
+#### 📊 Exploratory Data Analysis (EDA)
 
 - Identify which gender has a higher average spending score
 - Create a pivot table by age group and gender for average spending
@@ -27,21 +27,21 @@ This project applies customer segmentation techniques on a retail dataset to unc
 - Scatter plot: Annual Income vs Spending Score
 - Boxplot: Spending score grouped by age bins
 
-🔎 Dimensionality Reduction
+#### 🔎 Dimensionality Reduction
 
 - Apply PCA on standardized income and spending features
 - Plot explained variance ratio
 - Create scatter plot of PCA components
 - Apply t-SNE to visualize nonlinear customer structures
 
-Key Learning Outcomes
+#### Key Learning Outcomes
 
 - Acquired hands-on experience in data cleaning and preprocessing
 - Learned practical approaches for handling missing values and outliers
 - Applied feature engineering techniques to convert raw data into meaningful categories
 - Prepared and structured data for effective customer segmentation analysis
 
-Project Significance
+#### Project Significance
 
 Understanding customer behavior is vital for any business that wants to grow and remain competitive. By segmenting customers into groups with shared characteristics, companies can:
 
